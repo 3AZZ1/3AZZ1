@@ -26,5 +26,5 @@ Progress is posted on my blog and LinkedIn as I go.
 
 #### 📫 Find me
 
-- Blog: https://USERNAME.github.io
+- Blog: https://3azz1.github.io
 - LinkedIn: https://www.linkedin.com/in/raggui-salah-eddine
